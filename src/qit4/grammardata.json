@@ -1219,11 +1219,11 @@
                 "desc": "The party is being described neutrally"
             },
             "BEN": {
-                "name": "受益",
+                "name": "有利",
                 "desc": "The party is benefitting from the statement"
             },
             "DET": {
-                "name": "受損",
+                "name": "有害",
                 "desc": "The party is in detriment due to the statement"
             }
         }
@@ -1289,11 +1289,11 @@
                 "desc": "The party is being described neutrally"
             },
             "BEN": {
-                "name": "受益",
+                "name": "有利",
                 "desc": "The party is benefitting from the statement"
             },
             "DET": {
-                "name": "受損",
+                "name": "有害",
                 "desc": "The party is in detriment due to the statement"
             }
         }
