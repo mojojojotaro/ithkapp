@@ -1219,11 +1219,11 @@
                 "desc": "The party is being described neutrally"
             },
             "BEN": {
-                "name": "受利",
+                "name": "受益",
                 "desc": "The party is benefitting from the statement"
             },
             "DET": {
-                "name": "受害",
+                "name": "受損",
                 "desc": "The party is in detriment due to the statement"
             }
         }
@@ -1289,11 +1289,11 @@
                 "desc": "The party is being described neutrally"
             },
             "BEN": {
-                "name": "受利",
+                "name": "受益",
                 "desc": "The party is benefitting from the statement"
             },
             "DET": {
-                "name": "受害",
+                "name": "受損",
                 "desc": "The party is in detriment due to the statement"
             }
         }
@@ -1497,7 +1497,7 @@
     },
     "affScopeOf": {
         "type": "",
-        "title": "～に適用",
+        "title": "適用範囲",
         "popupdesc": "Which of the following concatenated formatives this actually applies to",
         "options": {
             "default": {
@@ -1560,7 +1560,7 @@
 
     "modAppliesTo": {
         "type": "",
-        "title": "～に適用",
+        "title": "適用範囲",
         "popupdesc": "Where the various other things apply to",
         "options": {
             "all": {
