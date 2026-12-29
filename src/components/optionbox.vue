@@ -74,17 +74,17 @@
           <option :key="5" :value="5">{{['sw','sy','zw','zy','čw','čy','šw','šy','žw','žy','jw','jy','lw','ly'].includes(affixes[index][0]) ? "度数. 5" : affixes[index][2] == 4 ? "STM" : affixes[index][2] == 3 && slot3Ref(index) ? "PDC" : "度数. 5"}}</option>
           <option :key="6" :value="6">{{['sw','sy','zw','zy','čw','čy','šw','šy','žw','žy','jw','jy','lw','ly'].includes(affixes[index][0]) ? "度数. 6" : affixes[index][2] == 4 ? "EFF" : affixes[index][2] == 3 && slot3Ref(index) ? "ITP" : "度数. 6"}}</option>
           <option :key="7" :value="7">{{['sw','sy','zw','zy','čw','čy','šw','šy','žw','žy','jw','jy','lw','ly'].includes(affixes[index][0]) ? "度数. 7" : affixes[index][2] == 4 ? "ERG" : affixes[index][2] == 3 && slot3Ref(index) ? "OGN" : "度数. 7"}}</option>
-          <option :key="8" :value="8" v-if="!['sy','zy','čy','šy','žy','jy','ly'].includes(affixes[index][0])">{{['sw','sy','zw','zy','čw','čy','šw','šy','žw','žy','jw','jy','lw','ly'].includes(affixes[index][0]) ? "Deg. 8" : affixes[index][2] == 4 ? "DAT" : affixes[index][2] == 3 && slot3Ref(index) ? "IDP" : "度数. 8"}}</option>
+          <option :key="8" :value="8" v-if="!['sy','zy','čy','šy','žy','jy','ly'].includes(affixes[index][0])">{{['sw','sy','zw','zy','čw','čy','šw','šy','žw','žy','jw','jy','lw','ly'].includes(affixes[index][0]) ? "度数. 8" : affixes[index][2] == 4 ? "DAT" : affixes[index][2] == 3 && slot3Ref(index) ? "IDP" : "度数. 8"}}</option>
           <option :key="9" :value="9">{{['sw','sy','zw','zy','čw','čy','šw','šy','žw','žy','jw','jy','lw','ly'].includes(affixes[index][0]) ? "度数. 9" : affixes[index][2] == 4 ? "IND" : affixes[index][2] == 3 && slot3Ref(index) ? "PAR" : "度数. 9"}}</option>
           <option :key="0" :value="0" v-if="!(['sy','zy','čy','šy','žy','jy','ly'].includes(affixes[index][0]) || (!['sw','sy','zw','zy','čw','čy','šw','šy','žw','žy','jw','jy','lw','ly'].includes(affixes[index][0]) && (affixes[index][2] == 4 || (affixes[index][2] == 3 && slot3Ref(index)))))">度数. 0</option>
           <!--<option v-for="num in (['sy','zy','čy','šy','žy','jy','ly'].includes(affixes[index][0])) ? [0,1,2,3,4,5,6,8] : Array(10).keys()" :key="(num+1)%10" :value="(num+1)%10">Deg. {{(num+1)%10}}</option>-->
           <option key="CA" value="CA" @click="calc6(index)">Cₐ-畳</option>
         </select>
         <select v-model="affixes[index][2]" @change="this.$emit('send-message',affixes,code)" :style="affixes[index][1] == 'CA' ? 'display:none' : 'display:inline-block'" :id="code+'affT'+index"> <!-- Dropdown 2 (Type) -->
-          <option :value="1">{{['sw','sy','zw','zy','čw','čy','šw','šy','žw','žy','jw','jy','lw','ly'].includes(affixes[index][0]) ? 'Series ' : '境遇型-'}}1</option>
-          <option :value="2">{{['sw','sy','zw','zy','čw','čy','šw','šy','žw','žy','jw','jy','lw','ly'].includes(affixes[index][0]) ? "Series " : '派生型-'}}2</option>
-          <option :value="3">{{['sw','sy','zw','zy','čw','čy','šw','šy','žw','žy','jw','jy','lw','ly'].includes(affixes[index][0]) ? "Series 3" : slot3Ref(index) ? "参照詞 (3)" : "直前型-3"}}</option>
-          <option :value="4">{{['sw','sy','zw','zy','čw','čy','šw','šy','žw','žy','jw','jy','lw','ly'].includes(affixes[index][0]) ? "Series 4" : "参照詞 (4)"}}</option>
+          <option :value="1">{{['sw','sy','zw','zy','čw','čy','šw','šy','žw','žy','jw','jy','lw','ly'].includes(affixes[index][0]) ? '系列 ' : '境遇型-'}}1</option>
+          <option :value="2">{{['sw','sy','zw','zy','čw','čy','šw','šy','žw','žy','jw','jy','lw','ly'].includes(affixes[index][0]) ? "系列 " : '派生型-'}}2</option>
+          <option :value="3">{{['sw','sy','zw','zy','čw','čy','šw','šy','žw','žy','jw','jy','lw','ly'].includes(affixes[index][0]) ? "系列 3" : slot3Ref(index) ? "参照詞 (3)" : "直前型-3"}}</option>
+          <option :value="4">{{['sw','sy','zw','zy','čw','čy','šw','šy','žw','žy','jw','jy','lw','ly'].includes(affixes[index][0]) ? "系列 4" : "参照詞 (4)"}}</option>
         </select>
       </div>
       <input type="button" value="Add" @click="affixes.push(['',1,1]); this.$emit('send-message',affixes,code)"/> <!-- Button to add another affix -->
